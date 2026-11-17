@@ -1,0 +1,99 @@
+/* CV estilo Harvard: Times, encabezado centrado, títulos con línea y fechas a la derecha */
+:root { --fs: 16px; }
+
+* { box-sizing: border-box; }
+
+body {
+  background: #fffee4;
+  color: #000;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: var(--fs);
+  line-height: 1.35;
+  margin: 0;
+}
+
+.toolbar {
+  position: fixed;
+  top: 12px;
+  right: 16px;
+  display: flex;
+  gap: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.toolbar button {
+  font: 13px Arial, Helvetica, sans-serif;
+  padding: 6px 12px;
+  border: 1px solid #000;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+}
+
+.toolbar button:hover { background: #eee; }
+.toolbar button.on { background: #000; color: #fff; }
+.toolbar button:focus-visible { outline: 2px solid #4a86c5; outline-offset: 2px; }
+
+.page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+
+header { text-align: center; margin-bottom: 14px; }
+header h1 { font-size: 1.9em; font-weight: 700; margin: 0 0 2px; }
+header p { margin: 2px 0; }
+header a { color: #4a86c5; text-decoration: none; }
+header a:hover { text-decoration: underline; }
+
+.icons a { display: inline-flex; align-items: center; gap: 4px; margin: 0 8px; }
+.icons svg { width: 16px; height: 16px; fill: #000; }
+
+hr { border: 0; border-top: 1px solid #d3d3d3; margin: 14px 0 0; }
+
+h2 {
+  font-size: 1.15em;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin: 18px 0 8px;
+  padding-bottom: 1px;
+  border-bottom: 1.5px solid #000;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.row .meta { white-space: nowrap; text-align: right; }
+.row .meta span { margin-left: 14px; }
+
+ul { margin: 2px 0 10px; padding-left: 4.4em; }
+ul li { margin: 0 0 1px; }
+
+a { color: inherit; }
+
+@media print {
+  /* margen 0 oculta la fecha, el título y la URL que agrega el navegador */
+  @page { size: A4; margin: 0; }
+  :root { --fs: 10.5pt; }
+  .toolbar { display: none; }
+  /* clone repite el padding en cada página */
+  .page { margin: 0; padding: 14mm 15mm; max-width: none; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  h2, .row { break-after: avoid; }
+  li { break-inside: avoid; }
+}
+
+@media (max-width: 640px) {
+  :root { --fs: 15px; }
+  /* la barra deja de flotar para no tapar el nombre */
+  .toolbar { position: static; justify-content: flex-end; padding: 12px 16px 0; }
+  .page { margin: 16px auto 32px; padding: 0 16px; }
+  header h1 { font-size: 1.6em; }
+  .row { flex-direction: column; gap: 0; }
+  .row .meta { text-align: left; white-space: normal; }
+  .row .meta span { margin: 0 14px 0 0; }
+  ul { padding-left: 1.4em; }
+}
