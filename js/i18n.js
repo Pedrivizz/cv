@@ -34,6 +34,16 @@ const translations = {
     projects: 'Proyectos',
     projects_list: [
       {
+        name: 'Woodland Perú',
+        role: 'Plataforma comercial para una empresa de teca, con Kodena',
+        place: 'Lima, Perú',
+        date: 'Oct 2026 – Presente',
+        items: [
+          'Web con catálogo de colecciones y regalos, Teca (asistente para cotizar por chat) y sistema interno de pedidos e inventario; iniciada en la Hackatón Transforma+ MIPYME 2026 (woodlandpe.com).',
+          'Stack: React 19, Vite, Hono, Cloudflare Workers, Supabase (Auth, RLS), Vitest.'
+        ]
+      },
+      {
         name: 'El Gordito',
         role: 'Agente de pedidos para una pollería',
         place: 'Lima, Perú',
@@ -62,16 +72,6 @@ const translations = {
         items: [
           'Página en un solo archivo, sin dependencias, con selector de universidad y ciclo, precios por modalidad, buscador de sedes y formulario de información.',
           'Stack: HTML, CSS, JavaScript.'
-        ]
-      },
-      {
-        name: 'Hotech Payments',
-        role: 'Microservicio de pagos',
-        place: 'Lima, Perú',
-        date: '2025',
-        items: [
-          'API REST de pagos con validación de datos y persistencia en MySQL.',
-          'Stack: Java, Spring Boot 3, Spring Data JPA, MySQL, Maven.'
         ]
       }
     ],
@@ -122,6 +122,16 @@ const translations = {
     projects: 'Projects',
     projects_list: [
       {
+        name: 'Woodland Perú',
+        role: 'Commercial platform for a teak company, with Kodena',
+        place: 'Lima, Peru',
+        date: 'Oct 2026 – Present',
+        items: [
+          'Website with a catalog of collections and gifts, Teca (a chat assistant for quotes) and an internal orders and inventory system; started at the Transforma+ MIPYME 2026 Hackathon (woodlandpe.com).',
+          'Stack: React 19, Vite, Hono, Cloudflare Workers, Supabase (Auth, RLS), Vitest.'
+        ]
+      },
+      {
         name: 'El Gordito',
         role: 'Ordering agent for a chicken restaurant',
         place: 'Lima, Peru',
@@ -150,16 +160,6 @@ const translations = {
         items: [
           'Single-file page with no dependencies: university and course selector, prices by payment plan, campus finder and an information form.',
           'Stack: HTML, CSS, JavaScript.'
-        ]
-      },
-      {
-        name: 'Hotech Payments',
-        role: 'Payments microservice',
-        place: 'Lima, Peru',
-        date: '2025',
-        items: [
-          'Payments REST API with input validation and MySQL persistence.',
-          'Stack: Java, Spring Boot 3, Spring Data JPA, MySQL, Maven.'
         ]
       }
     ],
