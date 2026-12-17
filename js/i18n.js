@@ -5,13 +5,13 @@ const translations = {
   es: {
     toolbarLabel: 'Idioma y acciones del documento',
     pdf: 'Descargar PDF',
-    role: 'Desarrollador Full Stack · Founder de W.A.S.D',
+    role: 'Desarrollador Full Stack · Founder de Kodena',
     summary: 'Resumen',
     sumRole: 'Desarrollador Full Stack',
     sumStack: 'React • TypeScript • Supabase • Java/Spring',
     sumItems: [
       'Construyo aplicaciones web de punta a punta: interfaces en React y TypeScript, APIs en Node.js (Express, Hono) y Java (Spring Boot), y bases de datos PostgreSQL.',
-      'Founder de W.A.S.D, startup que ayuda a pymes de Lima a conseguir, atender y fidelizar clientes por internet.',
+      'Founder de Kodena, startup de Lima que crea webs, agentes con IA y apps a medida para pymes.',
       'Trabajo con Supabase (Auth, RLS, migraciones SQL), despliegue en Vercel y Cloudflare Workers, y pruebas con Vitest y JUnit.'
     ],
     education: 'Educación',
@@ -26,10 +26,10 @@ const translations = {
     expPlace: 'Lima, Perú',
     expDate: 'Oct 2026 – Presente',
     expItems: [
-      'Fundé W.A.S.D, startup que ayuda a pymes de Lima a conseguir, atender y fidelizar clientes por internet.',
-      'Desarrollo con el equipo la plataforma comercial de Woodland Perú (Corporación Wood Land Peru S.A.C.), nuestro primer cliente, iniciada en la Hackatón Transforma+ MIPYME 2026: web pública en React 19 y Vite, API con Hono sobre Cloudflare Workers y panel administrativo.',
+      'Fundé Kodena, startup de Lima que crea webs, agentes con IA, sistemas de reservas y pedidos y apps a medida para pymes, con una demo previa y reportes semanales.',
+      'Desarrollo con el equipo la plataforma comercial de Woodland Perú (Corporación Wood Land Peru S.A.C.), nuestro primer cliente, iniciada en la Hackatón Transforma+ MIPYME 2026: web pública en React 19 y Vite, API con Hono sobre Cloudflare Workers, Teca (asistente para cotizar por chat) y sistema interno de pedidos e inventario (woodlandpe.com).',
       'Construí el modelo de datos en Supabase con migraciones SQL, políticas RLS, inventario transaccional y acceso del personal con Supabase Auth, con pruebas de migraciones y permisos en Vitest y PGlite.',
-      'Desarrollo WASD Connect, plataforma que conecta pymes de Lima con clientes cercanos (mapa, reservas y pedidos) con Next.js 16, Drizzle ORM y PostgreSQL.'
+      'Desarrollo una plataforma que conecta pymes de Lima con clientes cercanos (mapa, reservas y pedidos) con Next.js 16, Drizzle ORM y PostgreSQL.'
     ],
     projects: 'Proyectos',
     projects_list: [
@@ -87,19 +87,19 @@ const translations = {
     languages: 'Idiomas',
     langItems: ['Español — Nativo', 'Inglés — Intermedio'],
     events: 'Eventos',
-    eventItems: ['Hackatón Transforma+ MIPYME 2026 — participante con el equipo de W.A.S.D']
+    eventItems: ['Hackatón Transforma+ MIPYME 2026 — participante con el equipo de Kodena']
   },
 
   en: {
     toolbarLabel: 'Language and document actions',
     pdf: 'Download PDF',
-    role: 'Full Stack Developer · Founder of W.A.S.D',
+    role: 'Full Stack Developer · Founder of Kodena',
     summary: 'Summary',
     sumRole: 'Full Stack Developer',
     sumStack: 'React • TypeScript • Supabase • Java/Spring',
     sumItems: [
       'I build web applications end to end: React and TypeScript interfaces, APIs in Node.js (Express, Hono) and Java (Spring Boot), and PostgreSQL databases.',
-      'Founder of W.A.S.D, a startup that helps small businesses in Lima find, serve and keep customers online.',
+      'Founder of Kodena, a Lima startup that builds websites, AI agents and custom apps for small businesses.',
       'I work with Supabase (Auth, RLS, SQL migrations), deploy to Vercel and Cloudflare Workers, and test with Vitest and JUnit.'
     ],
     education: 'Education',
@@ -114,10 +114,10 @@ const translations = {
     expPlace: 'Lima, Peru',
     expDate: 'Oct 2026 – Present',
     expItems: [
-      'Founded W.A.S.D, a startup that helps small businesses in Lima find, serve and keep customers online.',
-      'Building, with the team, the commercial platform for Woodland Perú (Corporación Wood Land Peru S.A.C.), our first client, started at the Transforma+ MIPYME 2026 Hackathon: public website in React 19 and Vite, API with Hono on Cloudflare Workers, and an admin panel.',
+      'Founded Kodena, a Lima startup that builds websites, AI agents, booking and ordering systems and custom apps for small businesses, with an upfront demo and weekly reports.',
+      'Building, with the team, the commercial platform for Woodland Perú (Corporación Wood Land Peru S.A.C.), our first client, started at the Transforma+ MIPYME 2026 Hackathon: public website in React 19 and Vite, API with Hono on Cloudflare Workers, Teca (a chat assistant for quotes) and an internal orders and inventory system (woodlandpe.com).',
       'Built the Supabase data model with SQL migrations, RLS policies, transactional inventory and staff access through Supabase Auth, with migration and permission tests in Vitest and PGlite.',
-      'Developing WASD Connect, a platform that connects small businesses in Lima with nearby customers (map, bookings and orders) using Next.js 16, Drizzle ORM and PostgreSQL.'
+      'Developing a platform that connects small businesses in Lima with nearby customers (map, bookings and orders) using Next.js 16, Drizzle ORM and PostgreSQL.'
     ],
     projects: 'Projects',
     projects_list: [
@@ -175,7 +175,7 @@ const translations = {
     languages: 'Languages',
     langItems: ['Spanish — Native', 'English — Intermediate'],
     events: 'Events',
-    eventItems: ['Transforma+ MIPYME 2026 Hackathon — participant with the W.A.S.D team']
+    eventItems: ['Transforma+ MIPYME 2026 Hackathon — participant with the Kodena team']
   }
 };
 

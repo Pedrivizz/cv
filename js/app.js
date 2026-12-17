@@ -32,7 +32,7 @@ function render(language) {
     <h2>${t.education}</h2>
     ${entry('Universidad Peruana de Ciencias Aplicadas (UPC)', t.degree, t.eduPlace, t.eduDate, t.eduItems)}
     <h2>${t.experience}</h2>
-    ${entry('W.A.S.D', t.expRole, t.expPlace, t.expDate, t.expItems)}
+    ${entry('Kodena', t.expRole, t.expPlace, t.expDate, t.expItems)}
     <h2>${t.projects}</h2>
     ${t.projects_list.map((p) => entry(p.name, p.role, p.place, p.date, p.items)).join('')}
     <h2>${t.skills}</h2>
