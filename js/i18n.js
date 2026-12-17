@@ -11,7 +11,7 @@ const translations = {
     sumStack: 'React • TypeScript • Supabase • Java/Spring',
     sumItems: [
       'Construyo aplicaciones web de punta a punta: interfaces en React y TypeScript, APIs en Node.js (Express, Hono) y Java (Spring Boot), y bases de datos PostgreSQL.',
-      'Founder de Kodena, startup de Lima que crea webs, agentes con IA y apps a medida para pymes.',
+      'Founder de Kodena, startup de Lima que crea webs, agentes con IA y apps a medida para pymes y empresas.',
       'Trabajo con Supabase (Auth, RLS, migraciones SQL), despliegue en Vercel y Cloudflare Workers, y pruebas con Vitest y JUnit.'
     ],
     education: 'Educación',
@@ -26,7 +26,7 @@ const translations = {
     expPlace: 'Lima, Perú',
     expDate: 'Oct 2026 – Presente',
     expItems: [
-      'Fundé Kodena, startup de Lima que crea webs, agentes con IA, sistemas de reservas y pedidos y apps a medida para pymes, con una demo previa y reportes semanales.',
+      'Fundé Kodena, startup de Lima que crea webs, agentes con IA, sistemas de reservas y pedidos y apps a medida para pymes y empresas, con una demo previa y reportes semanales.',
       'Desarrollo con el equipo la plataforma comercial de Woodland Perú (Corporación Wood Land Peru S.A.C.), nuestro primer cliente, iniciada en la Hackatón Transforma+ MIPYME 2026: web pública en React 19 y Vite, API con Hono sobre Cloudflare Workers, Teca (asistente para cotizar por chat) y sistema interno de pedidos e inventario (woodlandpe.com).',
       'Construí el modelo de datos en Supabase con migraciones SQL, políticas RLS, inventario transaccional y acceso del personal con Supabase Auth, con pruebas de migraciones y permisos en Vitest y PGlite.',
       'Desarrollo una plataforma que conecta pymes de Lima con clientes cercanos (mapa, reservas y pedidos) con Next.js 16, Drizzle ORM y PostgreSQL.'
@@ -99,7 +99,7 @@ const translations = {
     sumStack: 'React • TypeScript • Supabase • Java/Spring',
     sumItems: [
       'I build web applications end to end: React and TypeScript interfaces, APIs in Node.js (Express, Hono) and Java (Spring Boot), and PostgreSQL databases.',
-      'Founder of Kodena, a Lima startup that builds websites, AI agents and custom apps for small businesses.',
+      'Founder of Kodena, a Lima startup that builds websites, AI agents and custom apps for small businesses and companies.',
       'I work with Supabase (Auth, RLS, SQL migrations), deploy to Vercel and Cloudflare Workers, and test with Vitest and JUnit.'
     ],
     education: 'Education',
@@ -114,7 +114,7 @@ const translations = {
     expPlace: 'Lima, Peru',
     expDate: 'Oct 2026 – Present',
     expItems: [
-      'Founded Kodena, a Lima startup that builds websites, AI agents, booking and ordering systems and custom apps for small businesses, with an upfront demo and weekly reports.',
+      'Founded Kodena, a Lima startup that builds websites, AI agents, booking and ordering systems and custom apps for small businesses and companies, with an upfront demo and weekly reports.',
       'Building, with the team, the commercial platform for Woodland Perú (Corporación Wood Land Peru S.A.C.), our first client, started at the Transforma+ MIPYME 2026 Hackathon: public website in React 19 and Vite, API with Hono on Cloudflare Workers, Teca (a chat assistant for quotes) and an internal orders and inventory system (woodlandpe.com).',
       'Built the Supabase data model with SQL migrations, RLS policies, transactional inventory and staff access through Supabase Auth, with migration and permission tests in Vitest and PGlite.',
       'Developing a platform that connects small businesses in Lima with nearby customers (map, bookings and orders) using Next.js 16, Drizzle ORM and PostgreSQL.'
